@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PinHue Privacy Policy</title>
+    <meta
+      name="description"
+      content="Privacy policy for PinHue, the Chrome extension that filters Pinterest by colour. PinHue collects no data."
+    />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --fg: #18181b;
+        --muted: #5f5f68;
+        --line: #e7e7ec;
+        --card: #f6f6f8;
+        --accent: #ff7a1a;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0e0e12;
+          --fg: #f3f3f6;
+          --muted: #a3a3ad;
+          --line: #26262c;
+          --card: #17171c;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          17px/1.65 -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          Helvetica,
+          Arial,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 56px 24px 80px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 36px;
+      }
+      .mark {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        flex: none;
+        position: relative;
+        background: conic-gradient(
+          #ff3b5c,
+          #ff7a1a,
+          #ffc21a,
+          #7ed321,
+          #16c79a,
+          #14a9ff,
+          #4f5bff,
+          #a24dff,
+          #ff3bb0,
+          #ff3b5c
+        );
+      }
+      .mark::after {
+        content: "";
+        position: absolute;
+        inset: 31%;
+        border-radius: 50%;
+        background: #fff;
+      }
+      .brand {
+        font-weight: 800;
+        font-size: 22px;
+        letter-spacing: -0.02em;
+      }
+      h1 {
+        font-size: clamp(30px, 6vw, 42px);
+        line-height: 1.15;
+        letter-spacing: -0.03em;
+        margin: 0 0 8px;
+      }
+      .updated {
+        color: var(--muted);
+        margin: 0 0 32px;
+        font-size: 15px;
+      }
+      .summary {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 20px 22px;
+        margin: 0 0 36px;
+      }
+      .summary strong {
+        display: block;
+        font-size: 18px;
+        margin-bottom: 4px;
+      }
+      h2 {
+        font-size: 21px;
+        letter-spacing: -0.01em;
+        margin: 36px 0 10px;
+      }
+      p,
+      li {
+        color: var(--fg);
+      }
+      ul {
+        padding-left: 22px;
+        margin: 8px 0;
+      }
+      li {
+        margin: 6px 0;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.9em;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 1px 6px;
+      }
+      footer {
+        margin-top: 48px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="mark" aria-hidden="true"></span>
+        <span class="brand">PinHue</span>
+      </header>
+
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: 2 December 2026</p>
+
+      <div class="summary">
+        <strong>The short version: PinHue collects no data.</strong>
+        Everything PinHue does happens inside your own browser. Nothing is sent
+        to the developer or to anyone else.
+      </div>
+
+      <p>
+        PinHue is a Chrome extension that lets you filter the pins on Pinterest
+        pages by a colour you choose. This policy explains what the extension
+        does with information while you use it.
+      </p>
+
+      <h2>Information we collect</h2>
+      <p>
+        None. PinHue does not collect, store on any server, sell or share any
+        personal information, browsing history, search terms or usage data.
+      </p>
+
+      <h2>What happens on your device</h2>
+      <ul>
+        <li>
+          To work out a pin's colours, PinHue downloads the small preview image
+          Pinterest already shows for that pin (from Pinterest's image server,
+          <code>pinimg.com</code>) and analyses it inside your browser. The
+          image and the results never leave your computer.
+        </li>
+        <li>
+          Your chosen colour, slider settings and panel position are saved with
+          Chrome's built-in extension storage, on your device only, so they are
+          remembered next time. Removing the extension deletes them.
+        </li>
+      </ul>
+
+      <h2>Permissions</h2>
+      <ul>
+        <li>
+          <strong>Pinterest pages:</strong> to show the colour panel and
+          highlight or fade pins.
+        </li>
+        <li>
+          <strong>pinimg.com:</strong> to read pin preview images so their
+          colours can be measured on your device.
+        </li>
+        <li>
+          <strong>Storage:</strong> to remember your settings on your device.
+        </li>
+        <li>
+          <strong>Scripting:</strong> to add the panel to a Pinterest tab that
+          was already open, without reloading it.
+        </li>
+      </ul>
+
+      <h2>Third parties</h2>
+      <p>
+        PinHue has no analytics, advertising or tracking, and it does not use
+        any third-party services.
+      </p>
+
+      <h2>Children</h2>
+      <p>
+        PinHue does not knowingly collect information from anyone, including
+        children.
+      </p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        If this policy changes, the new version will be posted on this page with
+        a new "Last updated" date.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        If you have questions about this policy, contact the developer through
+        the support link on PinHue's Chrome Web Store page.
+      </p>
+
+      <footer>
+        PinHue is an independent project and is not affiliated with, endorsed by
+        or sponsored by Pinterest, Inc. Pinterest is a trademark of Pinterest,
+        Inc.
+      </footer>
+    </main>
+  </body>
+</html>
